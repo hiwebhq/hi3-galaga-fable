@@ -83,3 +83,7 @@ js/levels.js          level manager, stage layouts, bonus stages
 js/ui.js              HUD, menus, screens
 js/game.js            engine loop, state machine, collisions, scoring, storage
 ```
+
+## License
+
+GPL-3.0-or-later (see `LICENSE`).
