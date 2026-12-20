@@ -1,3 +1,4 @@
+/* SPDX-License-Identifier: GPL-3.0-or-later */
 /* projectiles.js — Projectile manager (pooled player lasers and enemy shots). */
 (function (H) {
   'use strict';

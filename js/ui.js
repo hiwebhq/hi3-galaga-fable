@@ -1,3 +1,4 @@
+/* SPDX-License-Identifier: GPL-3.0-or-later */
 /* ui.js — UI manager: HUD, in-game messages, canvas menus and every screen. */
 (function (H) {
   'use strict';

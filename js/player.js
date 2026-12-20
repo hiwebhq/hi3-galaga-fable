@@ -1,3 +1,4 @@
+/* SPDX-License-Identifier: GPL-3.0-or-later */
 /* player.js — Player controller: movement, firing, capture, death and respawn. */
 (function (H) {
   'use strict';

@@ -1,3 +1,4 @@
+/* SPDX-License-Identifier: GPL-3.0-or-later */
 /* sprites.js — original pixel art (built at runtime, no image files) + bitmap font. */
 (function (H) {
   'use strict';

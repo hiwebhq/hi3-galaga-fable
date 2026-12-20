@@ -1,3 +1,4 @@
+/* SPDX-License-Identifier: GPL-3.0-or-later */
 /* audio.js — Audio manager. All sound is synthesized with the Web Audio API
  * (no audio files). Audio starts on the player's first interaction. */
 (function (H) {

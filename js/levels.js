@@ -1,3 +1,4 @@
+/* SPDX-License-Identifier: GPL-3.0-or-later */
 /* levels.js — Level manager: stage layouts, endless progression, attack scheduling,
  * bonus stages and the per-stage phase machine. */
 (function (H) {

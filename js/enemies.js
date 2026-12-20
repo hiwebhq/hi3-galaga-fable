@@ -1,3 +1,4 @@
+/* SPDX-License-Identifier: GPL-3.0-or-later */
 /* enemies.js — Enemy manager + formation manager: entry flights, formation sway,
  * dive attack patterns, commander squads, the capture beam and bonus-stage flight paths. */
 (function (H) {

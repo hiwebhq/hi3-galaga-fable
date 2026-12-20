@@ -1,3 +1,4 @@
+/* SPDX-License-Identifier: GPL-3.0-or-later */
 /* input.js — Input manager: keyboard, on-screen touch buttons, mouse / touch on the canvas. */
 (function (H) {
   'use strict';

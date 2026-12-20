@@ -1,3 +1,4 @@
+/* SPDX-License-Identifier: GPL-3.0-or-later */
 /* game.js — Game engine: main loop, state machine, collision system, scoring,
  * persistence, resizing and error handling. */
 (function (H) {

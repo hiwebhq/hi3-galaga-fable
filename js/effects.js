@@ -1,3 +1,4 @@
+/* SPDX-License-Identifier: GPL-3.0-or-later */
 /* effects.js — parallax starfield + pooled particle system, rings, score pop-ups,
  * screen shake and screen flash. Pools are pre-allocated: nothing is created mid-game. */
 (function (H) {

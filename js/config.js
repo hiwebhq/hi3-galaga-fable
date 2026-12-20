@@ -1,3 +1,4 @@
+/* SPDX-License-Identifier: GPL-3.0-or-later */
 /* HI3 - THE GALACTIC DEFENDER
  * config.js — every tunable game constant lives here.
  * Adjust these values to rebalance the game without touching the systems.
